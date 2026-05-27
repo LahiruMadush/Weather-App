@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <h1>Weather App</h1>
+
+    <div class="city-buttons">
+        <button class="city-button" onclick="getWeather('New York')">
+            <span class="flag-icon newyork-icon"></span>
+            New York
+        </button>
+        <button class="city-button" onclick="getWeather('London')">
+            <span class="flag-icon london-icon"></span>
+            London
+        </button>
+        <button class="city-button" onclick="getWeather('Tokyo')">
+            <span class="flag-icon tokyo-icon"></span>
+            Tokyo
+        </button>
+        <button class="city-button" onclick="getWeather('Colombo')">
+            <span class="flag-icon colombo-icon"></span>
+            Colombo
+        </button>
+        <button class="city-button" onclick="getWeather('Dubai')">
+            <span class="flag-icon dubai-icon"></span>
+            Dubai
+        </button>
+    </div>
+
+    <div id="weatherInfo" class="weather-info">
+        <p>Select a city to see the weather.</p>
+    </div>
+    <div id="watermark"> <h3> Version 3.5</h3> <br> <h3> Developrd By Lahiru</h3</div>
+    <script src="index.js"></script>
+</body>
+</html>
